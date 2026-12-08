@@ -54,10 +54,6 @@ For the demo we wrote a small Flask app with **five planted weaknesses**, attack
 ├── slides/               presentation.pdf (+ .pptx)
 ├── vulnerable-code/      app.py, exploit_demo.py, requirements.txt
 ├── fixed-code/           app.py, requirements.txt
-├── mini-sast/            mini_sast.py
-├── sast-dashboard/       dashboard.py, templates/, static/
-├── sast-rules/           python-security.yml (Semgrep rules)
-├── sast-reports/         before/after scan reports (JSON)
 └── demo-video/           backup-demo.mp4 (or link below)
 ```
 
